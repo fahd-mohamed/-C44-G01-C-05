@@ -15,7 +15,7 @@
         Saturday = 7
     }
     //Q02
-
+      
     // Define the enum with the four seasons
     enum Season
     {
